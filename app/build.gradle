@@ -1,0 +1,25 @@
+plugins {
+    id 'com.android.application' version '8.13.2'
+}
+
+android {
+    namespace = 'io.github.czcqty.kuaiduiadfilter'
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = 'io.github.czcqty.kuaiduiadfilter'
+        minSdk = 28
+        targetSdk = 36
+        versionCode = 5
+        versionName = '0.3.1'
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    compileOnly 'io.github.libxposed:api:102.0.0'
+}

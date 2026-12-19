@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="module_name">Kauxiliary</string>
+    <string name="module_description">适配快对 AI 7.11.2 和 7.13.0，可在快对设置中管理广告过滤和启动优化</string>
+</resources>
